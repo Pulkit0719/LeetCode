@@ -77,6 +77,7 @@
 | [0032-longest-valid-parentheses](https://github.com/Pulkit0719/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Pulkit0719/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Pulkit0719/LeetCode/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/Pulkit0719/LeetCode/tree/master/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/Pulkit0719/LeetCode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pulkit0719/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Pulkit0719/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -230,6 +231,7 @@
 | [0002-add-two-numbers](https://github.com/Pulkit0719/LeetCode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Pulkit0719/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Pulkit0719/LeetCode/tree/master/0013-roman-to-integer) |
+| [0062-unique-paths](https://github.com/Pulkit0719/LeetCode/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/Pulkit0719/LeetCode/tree/master/0067-add-binary) |
 | [0089-gray-code](https://github.com/Pulkit0719/LeetCode/tree/master/0089-gray-code) |
 | [0509-fibonacci-number](https://github.com/Pulkit0719/LeetCode/tree/master/0509-fibonacci-number) |
@@ -448,6 +450,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Pulkit0719/LeetCode/tree/master/0062-unique-paths) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Pulkit0719/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |

@@ -231,6 +231,7 @@
 | [0009-palindrome-number](https://github.com/Pulkit0719/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Pulkit0719/LeetCode/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/Pulkit0719/LeetCode/tree/master/0067-add-binary) |
+| [0089-gray-code](https://github.com/Pulkit0719/LeetCode/tree/master/0089-gray-code) |
 | [0509-fibonacci-number](https://github.com/Pulkit0719/LeetCode/tree/master/0509-fibonacci-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pulkit0719/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pulkit0719/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -296,6 +297,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/Pulkit0719/LeetCode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Pulkit0719/LeetCode/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/Pulkit0719/LeetCode/tree/master/0089-gray-code) |
 | [0222-count-complete-tree-nodes](https://github.com/Pulkit0719/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0260-single-number-iii](https://github.com/Pulkit0719/LeetCode/tree/master/0260-single-number-iii) |
 | [0389-find-the-difference](https://github.com/Pulkit0719/LeetCode/tree/master/0389-find-the-difference) |
@@ -384,6 +386,7 @@
 | [0046-permutations](https://github.com/Pulkit0719/LeetCode/tree/master/0046-permutations) |
 | [0052-n-queens-ii](https://github.com/Pulkit0719/LeetCode/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/Pulkit0719/LeetCode/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/Pulkit0719/LeetCode/tree/master/0089-gray-code) |
 | [0301-remove-invalid-parentheses](https://github.com/Pulkit0719/LeetCode/tree/master/0301-remove-invalid-parentheses) |
 ## Trie
 |  |

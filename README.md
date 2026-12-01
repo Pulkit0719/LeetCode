@@ -126,6 +126,7 @@
 | [0042-trapping-rain-water](https://github.com/Pulkit0719/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Pulkit0719/LeetCode/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Pulkit0719/LeetCode/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/Pulkit0719/LeetCode/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/Pulkit0719/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0068-text-justification](https://github.com/Pulkit0719/LeetCode/tree/master/0068-text-justification) |
 | [0078-subsets](https://github.com/Pulkit0719/LeetCode/tree/master/0078-subsets) |
@@ -331,6 +332,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Pulkit0719/LeetCode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Pulkit0719/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Pulkit0719/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Pulkit0719/LeetCode/tree/master/0169-majority-element) |
@@ -530,4 +532,8 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Pulkit0719/LeetCode/tree/master/3934-smallest-unique-subarray) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Pulkit0719/LeetCode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->

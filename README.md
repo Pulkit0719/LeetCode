@@ -126,6 +126,7 @@
 | [0040-combination-sum-ii](https://github.com/Pulkit0719/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/Pulkit0719/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Pulkit0719/LeetCode/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/Pulkit0719/LeetCode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Pulkit0719/LeetCode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Pulkit0719/LeetCode/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/Pulkit0719/LeetCode/tree/master/0059-spiral-matrix-ii) |
@@ -238,6 +239,7 @@
 | [0007-reverse-integer](https://github.com/Pulkit0719/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Pulkit0719/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Pulkit0719/LeetCode/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/Pulkit0719/LeetCode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/Pulkit0719/LeetCode/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/Pulkit0719/LeetCode/tree/master/0067-add-binary) |
 | [0089-gray-code](https://github.com/Pulkit0719/LeetCode/tree/master/0089-gray-code) |
@@ -443,6 +445,7 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Pulkit0719/LeetCode/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/Pulkit0719/LeetCode/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/Pulkit0719/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0200-number-of-islands](https://github.com/Pulkit0719/LeetCode/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/Pulkit0719/LeetCode/tree/master/0221-maximal-square) |

@@ -232,6 +232,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Pulkit0719/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pulkit0719/LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Pulkit0719/LeetCode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Pulkit0719/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pulkit0719/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Pulkit0719/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Math
@@ -318,6 +319,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/Pulkit0719/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0260-single-number-iii](https://github.com/Pulkit0719/LeetCode/tree/master/0260-single-number-iii) |
 | [0389-find-the-difference](https://github.com/Pulkit0719/LeetCode/tree/master/0389-find-the-difference) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Pulkit0719/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Pulkit0719/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Simulation
 |  |
@@ -411,6 +413,7 @@
 | [0089-gray-code](https://github.com/Pulkit0719/LeetCode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Pulkit0719/LeetCode/tree/master/0090-subsets-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/Pulkit0719/LeetCode/tree/master/0301-remove-invalid-parentheses) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Pulkit0719/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Trie
 |  |
 | ------- |

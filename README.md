@@ -163,6 +163,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pulkit0719/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Pulkit0719/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Pulkit0719/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Pulkit0719/LeetCode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3208-alternating-groups-ii](https://github.com/Pulkit0719/LeetCode/tree/master/3208-alternating-groups-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pulkit0719/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Pulkit0719/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
@@ -192,6 +193,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/Pulkit0719/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1357-apply-discount-every-n-orders](https://github.com/Pulkit0719/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Pulkit0719/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Pulkit0719/LeetCode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pulkit0719/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/Pulkit0719/LeetCode/tree/master/3934-smallest-unique-subarray) |
 ## String
@@ -322,6 +324,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/Pulkit0719/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0260-single-number-iii](https://github.com/Pulkit0719/LeetCode/tree/master/0260-single-number-iii) |
 | [0389-find-the-difference](https://github.com/Pulkit0719/LeetCode/tree/master/0389-find-the-difference) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Pulkit0719/LeetCode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Pulkit0719/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Pulkit0719/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Simulation

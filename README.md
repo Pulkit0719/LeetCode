@@ -154,6 +154,7 @@
 | [0221-maximal-square](https://github.com/Pulkit0719/LeetCode/tree/master/0221-maximal-square) |
 | [0238-product-of-array-except-self](https://github.com/Pulkit0719/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/Pulkit0719/LeetCode/tree/master/0260-single-number-iii) |
+| [0284-peeking-iterator](https://github.com/Pulkit0719/LeetCode/tree/master/0284-peeking-iterator) |
 | [0300-longest-increasing-subsequence](https://github.com/Pulkit0719/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/Pulkit0719/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Pulkit0719/LeetCode/tree/master/0349-intersection-of-two-arrays) |
@@ -356,6 +357,7 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Pulkit0719/LeetCode/tree/master/0225-implement-stack-using-queues) |
+| [0284-peeking-iterator](https://github.com/Pulkit0719/LeetCode/tree/master/0284-peeking-iterator) |
 | [0295-find-median-from-data-stream](https://github.com/Pulkit0719/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/Pulkit0719/LeetCode/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/Pulkit0719/LeetCode/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
@@ -584,4 +586,8 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Pulkit0719/LeetCode/tree/master/0056-merge-intervals) |
+## Iterator
+|  |
+| ------- |
+| [0284-peeking-iterator](https://github.com/Pulkit0719/LeetCode/tree/master/0284-peeking-iterator) |
 <!---LeetCode Topics End-->

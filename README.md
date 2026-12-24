@@ -115,6 +115,7 @@
 | [0733-flood-fill](https://github.com/Pulkit0719/LeetCode/tree/master/0733-flood-fill) |
 | [1254-number-of-closed-islands](https://github.com/Pulkit0719/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/Pulkit0719/LeetCode/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
+| [1263-minimum-moves-to-move-a-box-to-their-target-location](https://github.com/Pulkit0719/LeetCode/tree/master/1263-minimum-moves-to-move-a-box-to-their-target-location) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Pulkit0719/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Array
 |  |
@@ -163,6 +164,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/Pulkit0719/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0733-flood-fill](https://github.com/Pulkit0719/LeetCode/tree/master/0733-flood-fill) |
 | [1254-number-of-closed-islands](https://github.com/Pulkit0719/LeetCode/tree/master/1254-number-of-closed-islands) |
+| [1263-minimum-moves-to-move-a-box-to-their-target-location](https://github.com/Pulkit0719/LeetCode/tree/master/1263-minimum-moves-to-move-a-box-to-their-target-location) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pulkit0719/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Pulkit0719/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pulkit0719/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -482,6 +484,7 @@
 | [0463-island-perimeter](https://github.com/Pulkit0719/LeetCode/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/Pulkit0719/LeetCode/tree/master/0733-flood-fill) |
 | [1254-number-of-closed-islands](https://github.com/Pulkit0719/LeetCode/tree/master/1254-number-of-closed-islands) |
+| [1263-minimum-moves-to-move-a-box-to-their-target-location](https://github.com/Pulkit0719/LeetCode/tree/master/1263-minimum-moves-to-move-a-box-to-their-target-location) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Pulkit0719/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Pulkit0719/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Longest Increasing Subsequence
@@ -513,6 +516,7 @@
 | [0295-find-median-from-data-stream](https://github.com/Pulkit0719/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Pulkit0719/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Pulkit0719/LeetCode/tree/master/0451-sort-characters-by-frequency) |
+| [1263-minimum-moves-to-move-a-box-to-their-target-location](https://github.com/Pulkit0719/LeetCode/tree/master/1263-minimum-moves-to-move-a-box-to-their-target-location) |
 ## Bucket Sort
 |  |
 | ------- |

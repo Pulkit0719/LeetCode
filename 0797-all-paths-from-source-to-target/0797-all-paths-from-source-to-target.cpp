@@ -1,10 +1,9 @@
 
 class Solution {
 public:
-    vector<vector<int>> ans;
-    vector<int> path;
+    void dfs(int node, vector<vector<int>>& graph,
+             vector<int>& path, vector<vector<int>>& ans) {
 
-    void dfs(int node, vector<vector<int>>& graph) {
         path.push_back(node);
 
         if (node == graph.size() - 1) {
@@ -12,7 +11,7 @@ public:
         } 
         else {
             for (int next : graph[node]) {
-                dfs(next, graph);
+                dfs(next, graph, path, ans);
             }
         }
 
@@ -20,7 +19,11 @@ public:
     }
 
     vector<vector<int>> allPathsSourceTarget(vector<vector<int>>& graph) {
-        dfs(0, graph);
+        vector<vector<int>> ans;
+        vector<int> path;
+
+        dfs(0, graph, path, ans);
+
         return ans;
     }
 };

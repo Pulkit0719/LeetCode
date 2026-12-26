@@ -166,6 +166,7 @@
 | [0485-max-consecutive-ones](https://github.com/Pulkit0719/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Pulkit0719/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0733-flood-fill](https://github.com/Pulkit0719/LeetCode/tree/master/0733-flood-fill) |
+| [0930-binary-subarrays-with-sum](https://github.com/Pulkit0719/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [1254-number-of-closed-islands](https://github.com/Pulkit0719/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1263-minimum-moves-to-move-a-box-to-their-target-location](https://github.com/Pulkit0719/LeetCode/tree/master/1263-minimum-moves-to-move-a-box-to-their-target-location) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pulkit0719/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -207,6 +208,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Pulkit0719/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Pulkit0719/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0791-custom-sort-string](https://github.com/Pulkit0719/LeetCode/tree/master/0791-custom-sort-string) |
+| [0930-binary-subarrays-with-sum](https://github.com/Pulkit0719/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/Pulkit0719/LeetCode/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1357-apply-discount-every-n-orders](https://github.com/Pulkit0719/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Pulkit0719/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -555,6 +557,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/Pulkit0719/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [1208-get-equal-substrings-within-budget](https://github.com/Pulkit0719/LeetCode/tree/master/1208-get-equal-substrings-within-budget) |
 | [3208-alternating-groups-ii](https://github.com/Pulkit0719/LeetCode/tree/master/3208-alternating-groups-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Pulkit0719/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
@@ -563,6 +566,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Pulkit0719/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0930-binary-subarrays-with-sum](https://github.com/Pulkit0719/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [1208-get-equal-substrings-within-budget](https://github.com/Pulkit0719/LeetCode/tree/master/1208-get-equal-substrings-within-budget) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pulkit0719/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pulkit0719/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
